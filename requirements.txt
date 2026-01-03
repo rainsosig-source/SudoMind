@@ -1,0 +1,37 @@
+# SudoMind - AI-Powered Linux System Controller
+# Core Dependencies
+
+# LLM Engine
+transformers>=4.40.0
+torch>=2.0.0
+accelerate>=0.27.0
+
+# Web Search
+duckduckgo-search>=4.0.0
+requests>=2.31.0
+
+# Terminal UI
+rich>=13.7.0
+
+# API Server (원격 접속 지원)
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+websockets>=12.0
+python-multipart>=0.0.6
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Secure Credential Storage (자격 증명 보안 저장)
+keyring>=24.0.0        # OS 키체인 (Windows Credential, macOS Keychain)
+cryptography>=42.0.0   # 암호화된 파일 저장
+
+# SSH Server (선택사항)
+paramiko>=3.4.0
+
+# Optional: Tavily Search API (uncomment if you have API key)
+# tavily-python>=0.3.0
+
+# Desktop GUI
+PyQt6>=6.5.0
